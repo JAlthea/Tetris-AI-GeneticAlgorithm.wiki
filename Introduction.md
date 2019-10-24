@@ -3,7 +3,7 @@ This project was made by GameMakerStudio2.
 All codes were written by me.
 Thank you.
 -------------------------------------------
-Below is an example of an execution screen of this project.
+Below is an example of an execution screen for this project.
 </pre>
 
 
