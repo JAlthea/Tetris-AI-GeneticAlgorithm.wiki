@@ -1,7 +1,15 @@
-Welcome to the GeneticAlgorithmForTetris wiki!
+<pre>
+This project was made by GameMakerStudio2.
+All codes were written by me.
+Thank you.
+-------------------------------------------
+Below is an example of an execution screen of this project.
+</pre>
 
-![gameplay1](images/gameplay1.JPG)
-![gameplay2](images/gameplay2.JPG)
-![example1](images/example1.JPG)
-![example2](images/example2.JPG)
-![example3](images/example3.JPG)
+
+
+![gameplay1](https://github.com/JangAlthea/GeneticAlgorithmForTetris/blob/master/images/gameplay1.JPG)
+![gameplay2](https://github.com/JangAlthea/GeneticAlgorithmForTetris/blob/master/images/gameplay2.JPG)
+![example1](https://github.com/JangAlthea/GeneticAlgorithmForTetris/blob/master/images/example1.JPG)
+![example2](https://github.com/JangAlthea/GeneticAlgorithmForTetris/blob/master/images/example2.JPG)
+![example3](https://github.com/JangAlthea/GeneticAlgorithmForTetris/blob/master/images/example3.JPG)
